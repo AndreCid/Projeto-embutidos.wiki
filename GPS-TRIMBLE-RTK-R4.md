@@ -51,4 +51,28 @@ Primeiramente, conectar a antena de rádio ao GPS ROVER. Em seguida, encaixá-lo
 
 Após a estação estiver completamente montada, é possível realizar o levantamento da posição através da controladora. Além do método RTK, estão disponíveis os seguintes tipos de levantamento:
 
-* RTK e Preenchiemento - 
+* RTK e Preenchiemento - Este tipo de levantamento permite continuar um levantamento cinemático quando um contato de rádio é perdido. Os dados de preenchimento devem ser pós-processados.
+
+* RTK e Registro de dados - Este tipo de levantamento registra dados GNSS não processados durante um levantamento RTK.
+
+*  FastStatic - Um levantamento FastStatic é um levantamento pós processado que usa ocupações de até 20 minutos para coletar dados GNSS brutos. Os dados são pós processados para obtenção de precisões abaixo do centímetro. Tipicamente, os tempos de ocupação variam com base no número de satélites. Requer-se no mínimo quatro satélites.
+
+
+## CONFIGURAÇÃO DO GPS PARA ENTRADA NMEA
+
+Para utilizar o GPS com ROS, é necessário configurar as portas do ROVER para que ele permita saída de mensagens do tipo NMEA. A configuração precisa ser realizada no aplicativo [GPS Configurator ](kb.unavco.org/kb/assets/331/GPSCfg-v3711.exe)  da Trimble (A versão 3.771 foi utilizada para a configuração).  **OBS: Conectar a antena no ROVER antes de conecta-lo ao computador ou colocar a bateria nele.**
+
+Para conectar o ROVER no computador, basta utilizar uma de suas portas de dados (1 ou 2). É necessário utilizar um adaptador caso o computador utilizado não possua entrada para porta serial. Dentre vários adaptadores utilizados, o único que funcionou com os dispositivos TRIMBLE (GPS RTK e o GPS da trimble utilizado no Seekur Jr), foi o mostrado abaixo:
+![Adaptador USB-Serial](https://user-images.githubusercontent.com/44469467/61981063-f03a7f00-afce-11e9-853c-19b63cf17ffa.png)
+
+
+
+ ![Conexões no ROVER](https://user-images.githubusercontent.com/44469467/61979328-ea8e6a80-afc9-11e9-8a49-ee21573e2976.png)
+ 
+Se você for configurar a porta 1 para saída NMEA, conecte o ROVER no computador pela porta 2. Caso for utilizar a porta 2 para saída NMEA, conecte-o através da porta 1.
+
+
+
+Após instalar o GPS Configurator, selecionar o dispositivo utilizado
+
+
