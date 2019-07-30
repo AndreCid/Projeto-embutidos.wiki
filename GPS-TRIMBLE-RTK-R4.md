@@ -73,10 +73,28 @@ Para conectar o ROVER no computador, basta utilizar uma de suas portas de dados 
 Se você for configurar a porta 1 para saída NMEA, conecte o ROVER no computador pela porta 2. Caso for utilizar a porta 2 para saída NMEA, conecte-o através da porta 1.
 
 
+![Conexões](https://user-images.githubusercontent.com/44469467/62157802-5f241a80-b2e4-11e9-8fd9-b4ba0db72711.png)
 
 
 
 
-Após instalar o GPS Configurator, selecionar o dispositivo utilizado
+Após instalar o GPS Configurator, selecionar o dispositivo utilizado e a porta. Selecione a opção Trimble R8/R6/R4 e aperte em conectar 
+
+![gpsconfig1](https://user-images.githubusercontent.com/44469467/62158022-e3769d80-b2e4-11e9-8fe8-c7bcfa15b1f7.png)
+
+Em seguida, selecione a aba Serial outputs. Nesta aba é possível configurar quais tipos de mensagens, a frequência e a porta de saída. Para utilizar mensagens NMEA, selecione o botão "Add" na janela NMEA.
+
+![gpsconfig2](https://user-images.githubusercontent.com/44469467/62158178-3fd9bd00-b2e5-11e9-86a8-579b5ef40c57.png)
+
+Selecione ao tipo de mensagem, a frequência e a porta. As mensagens recomendadas são:
+
+* GGA - Possui latitude, longitude e tipo de correção.  
+* GST - Contém informações de erro.
+* PJT - Tipo de projeção utilizada.
+
+Porém outros tipos de mensagens também podem ser utilizadas.
 
 
+![Configuração](https://user-images.githubusercontent.com/44469467/62158519-005fa080-b2e6-11e9-823e-dd50d4894bb5.png)
+
+Após selecionar todas as mensagens desejadas, pressione "Aplicar" e em seguida "OK".
