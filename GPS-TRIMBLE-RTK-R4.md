@@ -15,9 +15,9 @@ O posicionamento diferencial (DGPS) consiste no posicionamento de uma estação 
 Dentro do método diferencial existe ainda o sistema **RTK**. O sistema RTK (Posicionamento Cinemático em Tempo Real) é composto por uma base de coordenadas conhecidas, que através de um link de rádio envia informações (correções) para o receptor móvel (rover), que faz o processamento dos dados em
 tempo real. 
 
-## MONTAGEM
+# MONTAGEM
 
-# Base
+## Base
 São necessários os componentes a seguir pra realizar a montagem da base da estação:
 
 * GNSS RTK R4 - BASE(Nº de Série - )
@@ -35,7 +35,7 @@ Em seguida, montar o tripé da antena do rádio, conectando sua saída na base T
 
 Em alguns casos, apenas a bateria externa não será suficiente para o funcionamento correto da do GPS, logo, pode-se utilizar a bateria do GPS BASE junto com a alimentação da bateria. 
 
-# Rover
+## Rover
 
 Componentes necessário:
 
@@ -47,7 +47,7 @@ Componentes necessário:
 
 Primeiramente, conectar a antena de rádio ao GPS ROVER. Em seguida, encaixá-lo no bastão de duas secções. Caso preciso, utilizar o tripé do rover para mante-lo fixo em algum ponto. Após a montagem, conectar a bateria no GPS ROVER. **OBS: Nunca ligar o GPS ROVER sem antes conectar a antena).**
 
-## LEVANTAMENTO
+# LEVANTAMENTO
 
 Após a estação estiver completamente montada, é possível realizar o levantamento da posição através da controladora. Além do método RTK, estão disponíveis os seguintes tipos de levantamento:
 
@@ -58,17 +58,22 @@ Após a estação estiver completamente montada, é possível realizar o levanta
 *  FastStatic - Um levantamento FastStatic é um levantamento pós processado que usa ocupações de até 20 minutos para coletar dados GNSS brutos. Os dados são pós processados para obtenção de precisões abaixo do centímetro. Tipicamente, os tempos de ocupação variam com base no número de satélites. Requer-se no mínimo quatro satélites.
 
 
-## CONFIGURAÇÃO DO GPS PARA ENTRADA NMEA
+# CONFIGURAÇÃO DO GPS PARA ENTRADA NMEA
 
 Para utilizar o GPS com ROS, é necessário configurar as portas do ROVER para que ele permita saída de mensagens do tipo NMEA. A configuração precisa ser realizada no aplicativo [GPS Configurator ](kb.unavco.org/kb/assets/331/GPSCfg-v3711.exe)  da Trimble (A versão 3.771 foi utilizada para a configuração).  **OBS: Conectar a antena no ROVER antes de conecta-lo ao computador ou colocar a bateria nele.**
 
 
 
 Para conectar o ROVER no computador, basta utilizar uma de suas portas de dados (1 ou 2). É necessário utilizar um adaptador caso o computador utilizado não possua entrada para porta serial. Dentre vários adaptadores utilizados, o único que funcionou com os dispositivos TRIMBLE (GPS RTK e o GPS da trimble utilizado no Seekur Jr), foi o mostrado abaixo:
-![Adaptador USB-Serial](https://user-images.githubusercontent.com/44469467/62132265-199b2980-b2b3-11e9-8950-b696158fbf1b.png)
+
+![Adaptador serial](https://user-images.githubusercontent.com/44469467/62157631-ffc60a80-b2e3-11e9-9745-b3615403b6c1.png)
+
 
 
 Se você for configurar a porta 1 para saída NMEA, conecte o ROVER no computador pela porta 2. Caso for utilizar a porta 2 para saída NMEA, conecte-o através da porta 1.
+
+
+
 
 
 
