@@ -62,13 +62,12 @@ Após a estação estiver completamente montada, é possível realizar o levanta
 
 Para utilizar o GPS com ROS, é necessário configurar as portas do ROVER para que ele permita saída de mensagens do tipo NMEA. A configuração precisa ser realizada no aplicativo [GPS Configurator ](kb.unavco.org/kb/assets/331/GPSCfg-v3711.exe)  da Trimble (A versão 3.771 foi utilizada para a configuração).  **OBS: Conectar a antena no ROVER antes de conecta-lo ao computador ou colocar a bateria nele.**
 
+
+
 Para conectar o ROVER no computador, basta utilizar uma de suas portas de dados (1 ou 2). É necessário utilizar um adaptador caso o computador utilizado não possua entrada para porta serial. Dentre vários adaptadores utilizados, o único que funcionou com os dispositivos TRIMBLE (GPS RTK e o GPS da trimble utilizado no Seekur Jr), foi o mostrado abaixo:
-![Adaptador USB-Serial](https://user-images.githubusercontent.com/44469467/61981063-f03a7f00-afce-11e9-853c-19b63cf17ffa.png)
+![Adaptador USB-Serial](https://user-images.githubusercontent.com/44469467/62132265-199b2980-b2b3-11e9-8950-b696158fbf1b.png)
 
 
-
- ![Conexões no ROVER](https://user-images.githubusercontent.com/44469467/61979328-ea8e6a80-afc9-11e9-8a49-ee21573e2976.png)
- 
 Se você for configurar a porta 1 para saída NMEA, conecte o ROVER no computador pela porta 2. Caso for utilizar a porta 2 para saída NMEA, conecte-o através da porta 1.
 
 
