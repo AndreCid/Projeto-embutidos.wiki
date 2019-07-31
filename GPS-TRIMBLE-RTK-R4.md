@@ -20,20 +20,20 @@ tempo real.
 ## Base
 São necessários os componentes a seguir pra realizar a montagem da base da estação:
 
-* GNSS RTK R4 - BASE(Nº de Série - )
+* GNSS RTK R4 - BASE(Nº de Série - 94443-33)
 * Base nivelante
 * Barra extensora (0.250m)
 * Base TDL450H
-* Tripé CRAN
+* Tripé CRAIN
 * Antena externa
 * Tripé da antena externa
 * Bateria
 
-Primeiramente, montar o tripé do GPS base e acoplar a base nivelante. Em seguida utilizar a barra extensora. Em seguida montar o GPS BASE no sistema. **OBS: Nunca ligar o GPS BASE sem antes conectar a antena).** No tripé, encaixar a base TDL450H. 
+Primeiramente, montar o tripé CRAIN GPS base e acoplar a base nivelante. Em seguida utilizar a barra extensora de 0,25 acoplando-a à base. Após tal montagem, prenda o GPS BASE na ponta da extensora. **OBS: Nunca ligar o GPS BASE sem antes conectar a antena.** Encaixar a base TDL450H em uma das pernas do Tripé. Após a montagem completa, utilize a base niveladora para ajustar o GPS Base, mantendo-o sempre nivelado.
 
-Em seguida, montar o tripé da antena do rádio, conectando sua saída na base TDL450H. Conectar a base TDL450 a porta 1 GPS BASE. Com a base e antena conectadas, ligar a bateria no sistema. A antena do rádio deve ser montada no local mais alto possível, com o aumento de duas vezes a altura da antena, o sinal melhora em 40%.
+Em seguida, montar o tripé da antena do rádio e a haste de apoio da antena próximo ao GPS Base. Montar o conjunto de antenas do rádio externo e encaixa-lo na haste do tripé de rádio. É possível ajustar a altura da antena de rádio atravéz da haste de apoio a até 2.5m. Após a montagem, conecte a saída da antena ao rádio TDL450H. Com o cabo de 3 terminais (Lemo de 7 pinos, Lemo de 5 pinos e Adaptador Xt para baterias) Conecte a base TDL450 a porta 1 do GPS BASE. Com a base e antena conectadas, ligar a bateria no sistema. A antena do rádio deve ser montada no local mais alto possível, com o aumento de duas vezes da altura da antena, o sinal melhora em 40%.
 
-Em alguns casos, apenas a bateria externa não será suficiente para o funcionamento correto da do GPS, logo, pode-se utilizar a bateria do GPS BASE junto com a alimentação da bateria. 
+Em alguns casos, apenas a bateria externa não será suficiente para o funcionamento correto do GPS, logo, deve-se utilizar a bateria do GPS BASE junto com a alimentação da bateria. 
 
 ## Rover
 
@@ -45,11 +45,53 @@ Componentes necessário:
 * Tripé para o rover, caso necessário
 * Suporte para controladora
 
-Primeiramente, conectar a antena de rádio ao GPS ROVER. Em seguida, encaixá-lo no bastão de duas secções. Caso preciso, utilizar o tripé do rover para mante-lo fixo em algum ponto. Após a montagem, conectar a bateria no GPS ROVER. **OBS: Nunca ligar o GPS ROVER sem antes conectar a antena).**
+Primeiramente, conectar a antena de rádio ao GPS ROVER. Em seguida, encaixá-lo no bastão de duas secções. Caso preciso, utilizar o bipé do rover para mante-lo fixo em algum ponto. Após a montagem, conectar a bateria no GPS ROVER. **OBS: Nunca ligar o GPS ROVER sem antes conectar a antena.**
+
+# CARACTERISTICAS GPS R4
+
+## Painel Frontal
+
+O GPS Trimble R4 possui um painel frontal com 3 LEDs que servem para a indicação de bateria, conexão de rádio e rastreamento de satélites. 
+
+![image](https://user-images.githubusercontent.com/44469467/62215451-5d5a6580-b37d-11e9-9218-ca6c7e721844.png)
+
+Além disso, ele possui apenas um botão. Pressione o botão para ligar, desligar ou realizar outras funções, como descrito abaixo:
+
+![image](https://user-images.githubusercontent.com/44469467/62215253-f6d54780-b37c-11e9-8536-c3a0930d8b38.png)
+
+** OBS: ** Ao manter pressionado o botão para desligar o GPS, o LED de satélites irá piscar indicando que se já se passou 2 segundos.
+
+### LEDs
+
+A tabela abaixo mostra os possíveis padrões dos LEDs para indicar o funcionamento do GPS:
+
+![LEDs](https://user-images.githubusercontent.com/44469467/62215676-c2ae5680-b37d-11e9-88a5-6f52710049a8.png)
+
+## Portas 
+
+O GPS (Rover e Base) possuem duas portas de troca de dados na parte inferior. A porta 1 pose ser utilizada tanto para transferência de dados quanto para alimentar o GPS, já a porta 2 serve apenas para comunicação. 
+
+![Portas](https://user-images.githubusercontent.com/44469467/62216408-17060600-b37f-11e9-9f51-97f42c8ce335.png)
+
+Para mais informações sobre a função de cada pino, veja o manual do fabricante, Cápitulo 9: Cables and Connectors.
+
+# ESPECIFICAÇÕES TÉCNICAS
+
+Visando a a integração do Rover em uma plataforma robótica móvel, é importante considerar as seguintes características do GPS:
+
+* Peso: 1.34 Kg
+* Dimensões: 19.0 cm de diâmetro e 11.2 cm de altura (considerando conectores). Porém recomenda-se a utilização de alguma hasate para aumentar a altura total.
+* Alimentação: 11 - 28 V DC na porta 1.
+* Tempo de operação utilizando apenas bateria interna: O tempo de operação pode variar de 3.7 horas (3 horas e 40 minutos) a 5.8 horas (5 horas e 50 minutos). O tempo de duração vai depender diretamente do modo de operação do GPS, sendo o modo RTK o que mais consume e o modo apenas receptor o que menos consume.
+* Temperatura de operação: -40ºC a 65ºC
+* Resistência: Resistência a água e poeira IP67 com proteção a submerção temporária de até 1 metro na água.
+* Output:  NMEA-0183: AVR; GGA; GSA; GST; GSV; PTNL,GGK; PTNL,GGK_SYNC; HDT; PTNL,PJK; PTNL,PJT; RMC, ROT; PTNL,VGK; VHD; VTG; ZDA; GSOF (Trimble Binary Streamed Output); RT17;   
+* Comunicação: Duas portas seriais RS-232 com baudrate de até 115200. Normalmente utiliza-se 38400.
+* Inicialização pode ser realizada em movimento ou não, tendo tempo de até 20s. 
 
 # LEVANTAMENTO
 
-Após a estação estiver completamente montada, é possível realizar o levantamento da posição através da controladora. Além do método RTK, estão disponíveis os seguintes tipos de levantamento:
+Após a estação estiver completamente montada, é possível realizar o levantamento da posição através da controladora. Para isso, ligue os dois GPS, pressionando os botões Além do método RTK, estão disponíveis os seguintes tipos de levantamento:
 
 * RTK e Preenchiemento - Este tipo de levantamento permite continuar um levantamento cinemático quando um contato de rádio é perdido. Os dados de preenchimento devem ser pós-processados.
 
