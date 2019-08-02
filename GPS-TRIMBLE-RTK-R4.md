@@ -91,6 +91,8 @@ Visando a a integração do Rover em uma plataforma robótica móvel, é importa
 
 # LEVANTAMENTO
 
+## Métodos de Levantamento 
+
 Após a estação estiver completamente montada, é possível realizar o levantamento da posição através da controladora. Para isso, ligue os dois GPS, pressionando os botões Além do método RTK, estão disponíveis os seguintes tipos de levantamento:
 
 * RTK e Preenchiemento - Este tipo de levantamento permite continuar um levantamento cinemático quando um contato de rádio é perdido. Os dados de preenchimento devem ser pós-processados.
@@ -98,6 +100,9 @@ Após a estação estiver completamente montada, é possível realizar o levanta
 * RTK e Registro de dados - Este tipo de levantamento registra dados GNSS não processados durante um levantamento RTK.
 
 *  FastStatic - Um levantamento FastStatic é um levantamento pós processado que usa ocupações de até 20 minutos para coletar dados GNSS brutos. Os dados são pós processados para obtenção de precisões abaixo do centímetro. Tipicamente, os tempos de ocupação variam com base no número de satélites. Requer-se no mínimo quatro satélites.
+
+# Controladora
+
 
 
 # CONFIGURAÇÃO DO GPS PARA ENTRADA NMEA
@@ -139,4 +144,4 @@ Porém outros tipos de mensagens também podem ser utilizadas.
 
 ![Configuração](https://user-images.githubusercontent.com/44469467/62158519-005fa080-b2e6-11e9-823e-dd50d4894bb5.png)
 
-Após selecionar todas as mensagens desejadas, pressione "Aplicar" e em seguida "OK".
+Na seção "Port settings" altere a opção "Parity" da porta a ser utiliza para "None". Após selecionar todas as mensagens desejadas, pressione "Aplicar" e em seguida "OK".
